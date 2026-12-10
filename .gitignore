@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+token.json
+client_secret*.json
+credentials*.json
+
+# generated
+runs/
+chroma/
+data/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# local Claude Code settings
+.claude/settings.local.json
