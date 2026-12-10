@@ -28,3 +28,8 @@ The meeting ends with a repo you can both build in on Friday: `core/schemas.py` 
 ## Notes
 
 (write decisions here during the meeting)
+
+**Candidate demo topics** (picked Dec 10, final choice to be agreed with Cyrine):
+
+1. "Does multi-agent debate improve LLM reasoning?" (main)
+2. "Can LLMs reason with fewer tokens without losing accuracy?" (efficiency)

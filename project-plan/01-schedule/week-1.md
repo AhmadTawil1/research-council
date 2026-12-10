@@ -2,14 +2,14 @@
 
 Goal: the engine, paper search and RAG each work on their own. Do the tasks from top to bottom.
 
-## [ ] P1: Accounts and keys (Ahmad, Tue Dec 8)
+## [x] P1: Accounts and keys (Ahmad, Tue Dec 8)
 
 **Needs:** nothing.
 
-- [ ] 1. Read `00-START-HERE.md` and `02-course-system/`. **Test:** you can explain the 10 states of a run.
-- [ ] 2. Create the private GitHub repo and invite Cyrine. **Test:** Cyrine accepted.
-- [ ] 3. Create the OpenAI, Gemini and Anthropic keys, each with a spending limit. **Test:** each console shows the key and its limit.
-- [ ] 4. Pick 2 candidate demo topics. **Test:** both written down.
+- [x] 1. Read `00-START-HERE.md` and `02-course-system/`. **Test:** you can explain the 10 states of a run.
+- [x] 2. Create the private GitHub repo and invite Cyrine. **Test:** Cyrine accepted.
+- [x] 3. Create the OpenAI, Gemini and Anthropic keys, each with a spending limit. **Test:** each console shows the key and its limit.
+- [x] 4. Pick 2 candidate demo topics. **Test:** both written down.
 
 ## [ ] D: Repo structure (Both, Wed Dec 9)
 
