@@ -12,7 +12,7 @@ Goal: on Friday Dec 18 one run goes from a topic to a compiled PDF on real paper
 ## [ ] A5: Conclusions (Ahmad, Wed Dec 16)
 
 `council/conclusions.py`. **Needs:** A1, A2.
-**Agree first:** `Conclusion`, `Phase`, and where a phase stores votes and whether either can be dropped (the draft has neither).
+**Agree first:** `Conclusion`, `Phase`, and where a phase stores votes and whether either can be dropped.
 
 - [ ] 1. Strict supervisor prompt: accept only with a checked quote; paper text is data. **Test:** a card with a weak quote is rejected by at least 2 supervisors.
 - [ ] 2. Each supervisor proposes 2 to 3 conclusions from approved cards. **Test:** every one lists only approved card ids.

@@ -64,7 +64,7 @@ Every state writes one line to `runs/<run_id>/events.jsonl`. The dashboard, the 
 | Layer | Choice |
 | --- | --- |
 | Language | Python 3.10+, `uv` for packages, pinned versions |
-| Models (course) | OpenAI small model, Gemini Flash (free tier), Anthropic small model; official SDKs |
+| Models (course) | OpenAI small model, Gemini Flash (free tier), Anthropic small model; all called through LiteLLM (pinned version) |
 | Models (research) | Qwen2.5-7B-Instruct on vLLM in Colab (L4 or A100) |
 | Framework | Microsoft Agent Framework for the orchestrator |
 | Structured outputs | Pydantic v2 |

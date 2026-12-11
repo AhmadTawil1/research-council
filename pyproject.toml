@@ -1,9 +1,11 @@
 [project]
 name = "research-council"
 version = "0.1.0"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.15"
 dependencies = [
+    "litellm==1.108.20",
     "pydantic==2.14.4",
+    "python-dotenv==1.2.4",
 ]
 
 [tool.uv]
@@ -12,6 +14,8 @@ package = false
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+markers = ["live: calls a real model API"]
+addopts = "-m 'not live'"
 
 [dependency-groups]
 dev = [

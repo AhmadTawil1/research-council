@@ -6,6 +6,7 @@ Goal: G3 on Wednesday (feature freeze), then the course evaluation and the resea
 
 `research/runner.py`. **Needs:** A1, A2, C3, A13. **Agree first:** `AgentAnswer`, `RunConfig`.
 
+- [ ] 0. Add the `"vllm"` provider to `ask()` (moved from A1). **Test:** a fake local server answers, then the real one.
 - [ ] 1. 5 agents, 3 rounds, debate, on vLLM. **Test:** a 5-question dry run works.
 - [ ] 2. Debate with quote check, through `run_consensus()`. **Test:** a bad quote is caught.
 - [ ] 3. Resume from the last saved question. **Test:** stop and restart; no question is lost or repeated.

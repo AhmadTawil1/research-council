@@ -2,7 +2,7 @@
 
 | Course topic | Where it appears |
 | --- | --- |
-| Python and the OpenAI SDK | `core/llm.py`; GPT is a supervisor; vLLM through the OpenAI-compatible API |
+| Python and the OpenAI SDK | `core/llm.py` through LiteLLM (OpenAI message format; ask the lecturer if direct SDK use is required); GPT is a supervisor; vLLM through the OpenAI-compatible API |
 | Structured outputs | Every vote, card, conclusion, phase and diagram request is a Pydantic model; malformed answers are refused |
 | Multi-agent systems | 3 supervisors with roles, blind review, debate, unanimous gates; 5 debaters in the research |
 | Design patterns | Debate, voting, reflection (revise after review), verifier, agent-as-tool (`request_diagram`), human in the loop ("Approve plan", disputed email), state machine |
