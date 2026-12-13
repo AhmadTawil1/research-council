@@ -20,6 +20,15 @@ All plans live in `project-plan/` (short Markdown files). Read only what the tas
 - What the final review must contain: `project-plan/02-course-system/final-output.md`
 - In or out of scope: `project-plan/02-course-system/scope.md`
 - Research design and metrics: `project-plan/03-research/`
+- What was actually done so far, decisions and why: `project-plan/context/week-N.md` (one file per week, for both team members)
+
+## Context folder
+
+`project-plan/context/` is our work log. The plan says what to build; the context says what was built, what was decided and what is still open.
+
+- Before starting a new ticket, read the latest `context/week-N.md` (and older ones if the task touches earlier work).
+- When a ticket is finished (when you add the line to `AI_USE.md`), add what was done and any decision to the current week's file, under the person's name. Keep it short and plain. Never write keys or secrets in it.
+- If the user says something was done or decided, add it too. Do not invent work that was not done.
 
 ## How to work on a ticket
 
@@ -31,7 +40,7 @@ When asked to "build ticket X":
 2. Build only what the ticket says. Do not start other tickets or add features from the "Waits" column of `scope.md`.
 3. Do one numbered step at a time: write its test in `tests/`, run it, show the result, tick the step, and wait before the next one.
 4. Do not run any git or GitHub command (`git`, `gh`). The team does all of that.
-5. At the end, add one line to `AI_USE.md`: date, ticket, what Claude Code wrote, what the human changed.
+5. At the end, add one line to `AI_USE.md`: date, ticket, what Claude Code wrote, what the human changed. Also update `project-plan/context/week-N.md`.
 
 ## Hard rules
 
@@ -49,7 +58,7 @@ When asked to "build ticket X":
 ## Stack and conventions
 
 - Python 3.10+, `uv` for packages; pin versions. Pydantic v2 for all model outputs (structured output; refuse malformed answers).
-- RAG: Chroma + `BAAI/bge-small-en-v1.5` + PyMuPDF. Tools: MCP Python SDK (FastMCP). Orchestrator: Microsoft Agent Framework (fallback: plain state machine with the same states).
+- RAG: Chroma + `BAAI/bge-small-en-v1.5` + PyMuPDF. Tools: MCP Python SDK (FastMCP). Orchestrator: LangGraph (fallback: plain state machine with the same states); it only orders the states, model calls still go through `ask()`.
 - LaTeX: Tectonic. Diagrams: Mermaid + `mmdc`. Dashboard: Streamlit. Stats: numpy, scipy, statsmodels.
 - Tests with `pytest`; use fake supervisors and stub data so tests cost $0 and run offline.
 - Type hints everywhere; short functions; no dead code.

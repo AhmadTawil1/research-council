@@ -10,7 +10,7 @@
 | Research runs take longer than planned | G4 at risk | Drop seed 3 first, then CommonsenseQA; never touch the course system |
 | PDF text is messy (two columns, formulas) | Quotes fail the check | Normalise spaces and hyphens; skip chunks under 200 characters; fall back to the abstract |
 | LaTeX does not compile | No PDF | 2 retries, then a simpler template |
-| Lecturer requires AutoGen or CrewAI | Framework change | Only the orchestrator changes; everything else is framework-free |
+| Lecturer requires another framework (Microsoft Agent Framework, AutoGen or CrewAI) | Framework change | Only the orchestrator changes; everything else is framework-free |
 
 ## Cut order when a session runs out of time
 

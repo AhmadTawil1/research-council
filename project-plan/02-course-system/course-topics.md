@@ -9,7 +9,7 @@
 | RAG | Shared Chroma store of paper chunks; every claim needs a retrieved, code-checked quote |
 | MCP | Paper search server (FastMCP); Google tools |
 | Guardrails and security | Quote check, accept needs evidence, blind first vote, cite check, prompt-injection rule and test, cost cap, size limits, keys outside the repo |
-| Agent framework | Microsoft Agent Framework runs the orchestrator |
+| Agent framework | LangGraph runs the orchestrator (ask the lecturer if a specific framework is required) |
 | CrewAI | Not used; one slide explains why. Ask the lecturer if it is required |
 | Local LLMs | Qwen2.5-7B on vLLM for all research runs; can play the supervisors during development |
 | Evaluation | Course system: 5-topic evaluation and hand-checked precision. Research: EM, F1, flips, gap closed, misinformation spread, statistics |

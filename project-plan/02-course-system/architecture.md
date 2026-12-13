@@ -1,6 +1,6 @@
 # Architecture
 
-One Python repo. The course system and the research share the `core/` engine. The orchestrator runs on Microsoft Agent Framework (AutoGen's successor); if that blocks you, a plain Python state machine with the same states is the fallback.
+One Python repo. The course system and the research share the `core/` engine. The orchestrator runs on LangGraph; if that blocks you, a plain Python state machine with the same states is the fallback. LangGraph only orders the states: model calls still go through `ask()`.
 
 ## Repo layout and owners
 
@@ -66,7 +66,7 @@ Every state writes one line to `runs/<run_id>/events.jsonl`. The dashboard, the 
 | Language | Python 3.10+, `uv` for packages, pinned versions |
 | Models (course) | OpenAI small model, Gemini Flash (free tier), Anthropic small model; all called through LiteLLM (pinned version) |
 | Models (research) | Qwen2.5-7B-Instruct on vLLM in Colab (L4 or A100) |
-| Framework | Microsoft Agent Framework for the orchestrator |
+| Framework | LangGraph for the orchestrator (pinned version, added at A4) |
 | Structured outputs | Pydantic v2 |
 | RAG | Chroma, `BAAI/bge-small-en-v1.5`, PyMuPDF |
 | Tools | MCP Python SDK (FastMCP) |
